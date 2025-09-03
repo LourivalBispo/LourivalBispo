@@ -20,7 +20,7 @@
 ---
 
 ## 📊 Estatísticas do GitHub
-![Lourival's GitHub stats](https://github-readme-stats.vercel.app/api?username=louroloko&show_icons=true&theme=gruvbox&hide_border=true)
+![Lourival's GitHub stats](https://github-readme-stats.vercel.app/api?username=LourivalBispo&show_icons=true&theme=gruvbox&hide_border=true)
 
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=lourivalbispo&layout=compact&theme=gruvbox&hide_border=true)
 
